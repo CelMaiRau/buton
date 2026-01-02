@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BSmart Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2 style="text-align:center; margin-top:20px;">BSmart Dashboard</h2>
+
+<div class="filters">
+    <div>
+        <label for="filter">Filtru:</label>
+        <select id="filter">
+            <option value="all">Toate</option>
+            <option value="online">Doar Online</option>
+            <option value="offline">Doar Offline</option>
+            <option value="alarms">Doar Alarme</option>
+        </select>
+    </div>
+
+    <div>
+        <input type="text" id="search" placeholder="Caută după ID device">
+    </div>
+</div>
+
+<table id="deviceTable">
+    <thead>
+        <tr>
+            <th>ID Device</th>
+            <th>Button</th>
+            <th>Baterie</th>
+            <th>Ultimul eveniment</th>
+            <th>Status</th>
+            <th>Locație</th>
+            <th>Acțiuni</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- rândurile vor fi generate de JS -->
+    </tbody>
+</table>
+
+<div class="add-device">
+    <h3>Adaugă Device Nou</h3>
+    <input type="text" id="newId" placeholder="ID Device">
+    <input type="text" id="newLoc" placeholder="Locație">
+    <button onclick="addDevice()">Adaugă Device</button>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
